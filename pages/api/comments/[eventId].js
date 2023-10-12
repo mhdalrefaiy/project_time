@@ -22,7 +22,8 @@ async function handler(req, res) {
       res.status(422).json({ message: "Invalid input" });
       client.close();
       return;
-    }
+    }    
+    
     const newComment = {
       // id: new Date().toISOString(),
       eventId,
@@ -30,7 +31,7 @@ async function handler(req, res) {
       name,
       text,
     };
-
+    
     // const db = client.db();
     // const result = await db.collection("comments").insertOne(newComment);
 
